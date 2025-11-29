@@ -1,0 +1,40 @@
+// Role-Based Access Control Permissions
+export const ROLE_PERMISSIONS = {
+  "EDI Admin": {
+    viewDashboard: true,
+    manageTradingPartners: true,
+    viewFiles: true,
+    uploadFiles: true,
+    reprocessFiles: true,
+    manageUsers: true,
+    viewLog: true,
+    viewRuntimeMonitor: true,
+    viewErrorQueue: true,
+    viewData: true,
+  },
+  "Business User": {
+    viewDashboard: true,
+    manageTradingPartners: false,
+    viewFiles: true,
+    uploadFiles: true,
+    reprocessFiles: false,
+    manageUsers: false,
+    viewLog: true,
+    viewRuntimeMonitor: true,
+    viewErrorQueue: true,
+    viewData: true,
+  },
+  "Support / Ops": {
+    viewDashboard: true,
+    manageTradingPartners: false,
+    viewFiles: true,
+    uploadFiles: true,
+    reprocessFiles: true,
+    manageUsers: false,
+    viewLog: true,
+    viewRuntimeMonitor: true,
+    viewErrorQueue: true,
+    viewData: true,
+  },
+};
+
